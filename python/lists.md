@@ -10,7 +10,7 @@ Every exercise links to [BugHunt](https://trybughunt.com/?utm_source=github&utm_
 
 ```python
 def middle_item(items):
-    return items[len(items) / 2]
+    return items[len(items) // 2]
 ```
 
 **What it should do:** middle_item(items) returns the item in the middle of the list. Example: middle_item([1, 2, 3]) → 2.
@@ -31,7 +31,8 @@ The error mentions float. What is len(items) / 2?
 
 ```python
 def sorted_names(names):
-    return names.sort()
+    names.sort()
+    return names
 ```
 
 **What it should do:** sorted_names(names) returns the names in A to Z order. Example: sorted_names(["b", "a"]) → ["a", "b"].
@@ -52,7 +53,7 @@ What does names.sort() return?
 
 ```python
 def add_tag(tags, new_tag):
-    tags = tags.append(new_tag)
+    tags.append(new_tag)
     return tags
 ```
 
@@ -75,7 +76,7 @@ What does tags.append(new_tag) return?
 ```python
 def countdown(n):
     numbers = []
-    for i in range(n, 0, -1):
+    for i in range(n, -1, -1):
         numbers.append(i)
     return numbers
 ```
@@ -101,6 +102,7 @@ def countdown(n):
     result = []
     while n > 0:
         result.append(n)
+        n -=1
     return result
 ```
 
